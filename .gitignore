@@ -1,0 +1,12 @@
+*.pyc
+*.swp
+*.swo
+*.egg*
+.coverage
+.tox
+htmlcov
+vcr/*
+docs/_build
+tags
+build/
+dist/
