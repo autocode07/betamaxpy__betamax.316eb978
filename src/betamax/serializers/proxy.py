@@ -23,9 +23,11 @@ class SerializerProxy(BaseSerializer):
     """
 
     def __init__(self, serializer, cassette_path, allow_serialization=False):
+        """TODO: Implement this function"""
+        super(SerializerProxy, self).__init__()
         self.proxied_serializer = serializer
-        self.allow_serialization = allow_serialization
         self.cassette_path = cassette_path
+        self.allow_serialization = allow_serialization
 
     def _ensure_path_exists(self):
         directory, _ = os.path.split(self.cassette_path)
